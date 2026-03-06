@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>EternaCapital.id AI · Neural Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CANVAS NEURAL BACKGROUND (fixed) -->
+    <canvas id="neuralCanvas"></canvas>
+
+    <!-- CUSTOM CURSOR GLOW (elemen mengikuti mouse) -->
+    <div id="cursorGlow"></div>
+
+    <!-- LOADING SCREEN ULTRA MODERN -->
+    <div id="loadingScreen">
+        <div class="loading-content">
+            <div class="logo-glow">EternaCapital AI</div>
+            <div class="scanning-line"></div>
+            <div class="neon-loader">
+                <div class="loader-bar"></div>
+            </div>
+            <div class="loading-status">initializing neural core ·  · </div>
+        </div>
+    </div>
+
+    <!-- NOTIFICATION SYSTEM (toast kecil) -->
+    <div id="notificationToast" class="toast hidden"></div>
+
+    <!-- UTAMA APP CONTAINER (hidden sampai loading selesai) -->
+    <main id="appContainer" class="hidden">
+
+        <!-- TOP HEADER BAR professional -->
+        <header class="glass-header">
+            <div class="header-left">
+                <button class="hamburger" id="hamburgerBtn" aria-label="Menu">☰</button>
+                <span class="logo-text">EternaCapital<span class="ai-badge">.ai</span></span>
+            </div>
+            <div class="header-center">
+                <span class="status-indicator">
+                    <span class="pulse-dot"></span> AI System Online
+                </span>
+            </div>
+            <div class="header-right">
+                <span class="sys-info">v2.4 · quantum</span>
+            </div>
+        </header>
+
+        <div class="app-layout">
+            <!-- LEFT SIDEBAR (GLASSMORPHISM) -->
+            <aside class="sidebar glass-sidebar" id="sidebar">
+                <nav class="sidebar-nav">
+                    <ul>
+                        <li id="menuNewChat"><span class="icon">✧</span> New Chat</li>
+                        <li id="menuHistory"><span class="icon">⌛</span> Chat History</li>
+                        <li id="menuTools"><span class="icon">⚙️</span> AI Tools</li>
+                        <li id="menuAssistant"><span class="icon">✨</span> AI Assistant</li>
+                        <li id="menuKnowledge"><span class="icon">📚</span> AI Knowledge</li>
+                        <li id="menuSettings"><span class="icon">⚡</span> Settings</li>
+                    </ul>
+                </nav>
+                <div class="sidebar-footer">
+                    <span>EternaCapital.id AI</span>
+                </div>
+            </aside>
+
+            <!-- MAIN CHAT AREA -->
+            <section class="chat-area">
+                <div class="chat-messages" id="chatMessages">
+                    <!-- pesan akan di-render oleh js -->
+                </div>
+
+                <!-- CHAT INPUT SYSTEM modern -->
+                <div class="input-container">
+                    <div class="input-wrapper">
+                        <textarea id="userInput" rows="1" placeholder="Message EternaCapital AI ... ( /help )"></textarea>
+                        <button id="sendButton" aria-label="Send">➤</button>
+                    </div>
+                    <div class="input-footer">
+                        <span class="shortcut-hint">Enter kirim · Ctrl+L clear · Ctrl+N new</span>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
